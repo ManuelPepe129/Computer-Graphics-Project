@@ -10,6 +10,10 @@ Developed for the Computer Graphics course (*Informatica Grafica*, 02BHIOV) at P
 |---|---|
 | ![Brick maze with props and on-screen counters](docs/images/maze.jpg) | ![Main menu](docs/images/menu.png) |
 
+| Exploring the maze | Throwing an axe at a ghost |
+|---|---|
+| ![Walking through the maze](docs/images/corridor.gif) | ![An axe hitting a ghost](docs/images/combat.gif) |
+
 ## Gameplay
 
 You start with **3 lives** and **5 axes**. Reach the exit to save your name, time and points to the leaderboard.
